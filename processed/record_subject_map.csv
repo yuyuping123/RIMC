@@ -1,0 +1,198 @@
+db,record,record_id,patient_no,age,sex,diagnosis,header_comments,subject_id,n_records_in_subject
+mit,100,100,,69,M,,"69 M 1085 1629 x1 | Aldomet, Inderal",100,1
+mit,101,101,,75,F,,75 F 1011 654 x1 | Diapres,101,1
+mit,103,103,,,,,"-1 M 742 654 x1 | Diapres, Xyloprim",103,1
+mit,105,105,,73,F,,"73 F 1624 1629 x1 | Digoxin, Nitropaste, Pronestyl | The PVCs are uniform.  The predominant feature of this tape is | high-grade noise and artifact.",105,1
+mit,106,106,,24,F,,24 F 1581 654 x1 | Inderal | The PVCs are multiform.,106,1
+mit,108,108,,87,F,,"87 F 1227 654 x1 | Digoxin, Quinaglute | There is borderline first degree AV block and sinus arrhythmia.  The | PVCs are multiform.  The lower channel exhibits considerable noise and | baseline shifts.",108,1
+mit,109,109,,64,M,,64 M 1508 694 x1 | Quinidine | There is first degree AV block.  The PVCs are multiform.,109,1
+mit,111,111,,47,F,,"47 F 937 167 x1 | Digoxin, Lasix | There is first degree AV block.  There are short bursts of both baseline | shifts and muscle noise, but in general, the quality is excellent.",111,1
+mit,112,112,,54,M,,"54 M 903 654 x2 | Digoxin, Pronestyl | There is S-T segment depression in the upper channel.",112,1
+mit,113,113,,24,F,,24 F 1240 2851 x1 | None | The variation in the rate of normal sinus rhythm is possibly due to a | wandering atrial pacemaker.,113,1
+mit,114,114,,72,F,,72 F 750 1629 x1 | Digoxin | The PVCs are uniform.,114,1
+mit,115,115,,39,F,,39 F 994 167 x2 | None,115,1
+mit,116,116,,68,M,,68 M 1453 1629 x2 | None | There are two PVC forms.,116,1
+mit,117,117,,69,M,,69 M 950 654 x2 | None,117,1
+mit,118,118,,69,M,,"69 M 1456 653 x2 | Digoxin, Norpace | The PVCs are multiform.",118,1
+mit,119,119,,51,F,,51 F 1129 654 x2 | Pronestyl | The PVCs are uniform.,119,1
+mit,121,121,,83,F,,"83 F 1245 167 x2 | Digoxin, Isordil, Nitropaste",121,1
+mit,122,122,,51,M,,"51 M 640 654 x2 | Digoxin, Lasix, Pronestyl | The lower channel has low-amplitude high-frequency noise throughout.",122,1
+mit,123,123,,63,F,,"63 F 1482 694 x2 | Digoxin, Inderal | The PVCs are uniform and interpolated.",123,1
+mit,124,124,,77,M,,"77 M 1199 653 x2 | Digoxin, Isordil, Quinidine | The PVCs are multiform.  The junctional escape beats follow PVCs.",124,1
+mit,200,200,,64,M,,"64 M 1953 3655 x1 | Digoxin, Quinidine | The PVCs are multiform.  There are occasional bursts of high-frequency | noise in the upper channel, and severe noise and artifact in the lower | channel.",200,1
+mit,201,201,,68,M,,"68 M 1960 2851 x1 | Digoxin, Hydrochlorthiazide, Inderal, KCl | The PVCs are uniform and late-cycle.  Junctional escape beats occur following | episodes of ventricular trigeminy.",201,2
+mit,202,202,,68,M,,"68 M 1960 2851 x1 | Digoxin, Hydrochlorthiazide, Inderal, KCl | The PVCs are uniform and late-cycle.  This record was taken from the same | analog tape as record 201.",201,2
+mit,203,203,,43,M,,"43 M 1878 356 x1 | Coumadin, Digoxin, Heparin, Hygroton, Lasix | The PVCs are multiform.  There are QRS morphology changes in the upper | channel due to axis shifts.  There is considerable noise in both channels, | including muscle artifact and baseline shifts.  This is a very difficult | record, even for humans!",203,1
+mit,205,205,,59,M,,"59 M 1957 694 x2 | Digoxin, Quinaglute | The PVCs are of two forms, one of which is much more common than the other.",205,1
+mit,207,207,,89,F,,"89 F 859 694 x1 | Digoxin, Quinaglute | This is an extremely difficult record.  The predominant rhythm is normal | sinus with first degree AV block and left bundle branch block.  There are | periods when the conduction block changes to a right bundle branch block | pattern.  The PVCs are multiform.  Idioventricular rhythm appears following | the longest episode of ventricular flutter.  The record ends during the | episode of SVTA.",207,1
+mit,208,208,,23,F,,"23 F 2546 N/A x1 | None | The PVCs are uniform.  The couplets, many of which include a fusion PVC, are | often seen in a bigeminal pattern.   The triplets each consist of two | PVCs and a fusion PVC.",208,1
+mit,209,209,,62,M,,"62 M 1202 654 x1 | Aldomet, Hydrodiuril, Inderal",209,1
+mit,210,210,,89,M,,89 M 2461 694 x1 | None | The PVCs are multiform.,210,1
+mit,212,212,,32,F,,32 F 2879 171 x1 | None | There is rate-related right bundle branch block which appears when the heart | rate exceeds approximately 90 bpm.,212,1
+mit,213,213,,61,M,,"61 M 2817 1629 x1 | Digoxin | The PVCs are multiform and usually late-cycle, frequently resulting in | fusion PVCs.  The morphology of the fusion PVCs varies from almost normal | to almost identical to that of the PVCs.",213,1
+mit,214,214,,53,M,,"53 M 3189 1629 x1 | Digoxin, Dilantin | The PVCs are multiform.  There are two episodes of artifactual amplitude | decrease and one occurrence of tape slippage.",214,1
+mit,215,215,,81,M,,81 M 2633 694 x1 | None | The PVCs are multiform.  There are two very short occurrences of tape slippage | (each less than one second in duration).,215,1
+mit,219,219,,,,,-1 M 978 654 x1 | Digoxin | Following some conversions from atrial fibrillation to normal sinus | rhythm are pauses up to 3 seconds in duration.  The PVCs are multiform.,219,1
+mit,220,220,,87,F,,87 F 1543 654 x2 | Digoxin,220,1
+mit,221,221,,83,M,,"83 M 1268 694 x1 | Hydrochlorthiazide, Lasix | The PVCs are multiform, but one form is much more common than the others.",221,1
+mit,222,222,,84,F,,"84 F 1633 1629 x1 | Digoxin, Quinidine | The episodes of paroxysmal atrial flutter/fibrillation are usually | followed by nodal escape beats.  There are several intervals of | high-frequency noise/artifact in both channels.",222,1
+mit,223,223,,73,M,,73 M 3070 654 x2 | None | The PVCs are multiform.  The two longest episodes of ventricular tachycardia | are slow (100 to 105 bpm) and bidirectional.,223,1
+mit,228,228,,80,F,,"80 F 2775 1629 x1 | Digoxin, Norpace | There is first degree AV block.  The PVCs are multiform.  There are | three short occurrences of tape slippage with a maximum duration of 2.2 | seconds.",228,1
+mit,230,230,,32,M,,32 M 2992 3655 x2 | Dilantin,230,1
+mit,231,231,,72,F,,"72 F 2009 2851 x2 | None | AV conduction is quite abnormal with periods of 2:1 AV block, examples | of Mobitz II block, and right bundle branch block which appears to be | rate-related.  The couplet is probably ventricular.",231,1
+mit,232,232,,76,F,,"76 F 2777 3655 x2 | Aldomet, Inderal | The rhythm is compatible with sick sinus syndrome.  There is underlying | sinus bradycardia, first degree AV block, and frequent ectopic atrial runs | at rates of 80 to 90 bpm.  There are numerous long pauses up to 6 seconds | in duration.",232,1
+mit,233,233,,57,M,,57 M 1682 654 x2 | Dilantin | The PVCs are multiform.,233,1
+mit,234,234,,56,F,,56 F 1971 3655 x2 | None | The PVCs are uniform.,234,1
+incart,I01,1001,1,65,F,"coronary artery disease, arterial hypertension","<age>: 65 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 1 | PVCs, noise",1001,2
+incart,I02,1002,1,65,F,"coronary artery disease, arterial hypertension","<age>: 65 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 1 | ventricular trigeminy, ventricular couplets",1001,2
+incart,I03,1003,2,59,M,acute mi,"<age>: 59 <sex>: M <diagnoses> Acute MI | patient 2 | ST elevation, PVCs",1003,3
+incart,I04,1004,2,59,M,acute mi,"<age>: 59 <sex>: M <diagnoses> Acute MI | patient 2 | bradycardia, tachycardia, PVCs, ventricular couplets, paroxysmal VT",1003,3
+incart,I05,1005,2,59,M,acute mi,<age>: 59 <sex>: M <diagnoses> Acute MI | patient 2 | paroxysmal VT,1003,3
+incart,I06,1006,3,80,M,transient ischemic attack,"<age>: 80 <sex>: M <diagnoses> Transient ischemic attack | patient 3 | ST changes, PVCs",1006,2
+incart,I07,1007,3,80,M,transient ischemic attack,"<age>: 80 <sex>: M <diagnoses> Transient ischemic attack | patient 3 | PVCs, supraventricular triplets",1006,2
+incart,I08,1008,4,51,F,,"<age>: 51 <sex>: F | patient 4 | ventricular bigeminy, ventricular couplets",1008,1
+incart,I09,1009,5,68,M,,"<age>: 68 <sex>: M | patient 5 | ventricular couplets, ventricular escape beats, AV nodal block 2 degree Moebits 1",1009,3
+incart,I10,1010,5,68,M,,"<age>: 68 <sex>: M | patient 5 | tachycardia, AV nodal block 2 degree Moebits 1, noise",1009,3
+incart,I11,1011,5,68,M,,"<age>: 68 <sex>: M | patient 5 | PVCs, AV nodal block 2 degree Moebits 1",1009,3
+incart,I12,1012,6,39,F,,"<age>: 39 <sex>: F | patient 6 | ST depression, ventricular couplets",1012,3
+incart,I13,1013,6,39,F,,<age>: 39 <sex>: F | patient 6 | PVCs,1012,3
+incart,I14,1014,6,39,F,,"<age>: 39 <sex>: F | patient 6 | PVCs, baseline wander",1012,3
+incart,I15,1015,7,57,M,transient ischemic attack,"<age>: 57 <sex>: M <diagnoses> Transient ischemic attack | patient 7 | ST depression, PVCs",1015,1
+incart,I16,1016,8,64,M,transient ischemic attack,"<age>: 64 <sex>: M <diagnoses> Transient ischemic attack | patient 8 | right bundle branch block, polymorphic PVCs, noise",1016,2
+incart,I17,1017,8,64,M,transient ischemic attack,"<age>: 64 <sex>: M <diagnoses> Transient ischemic attack | patient 8 | bradycardia, PVCs, right bundle branch block,",1016,2
+incart,I18,1018,9,18,F,,"<age>: 18 <sex>: F | patient 9 | PVCs, numerous fusion beats",1018,2
+incart,I19,1019,9,18,F,,"<age>: 18 <sex>: F | patient 9 | ventricular trigeminy, PVCs",1018,2
+incart,I20,1020,10,59,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 59 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 10 | ventricular couplets, fusion beats; APCs, atrial couplets, blocked APCs, paroxysmal supraventricular tachycardia",1020,3
+incart,I21,1021,10,59,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 59 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 10 | PVCs, APCs, atrial couplets, blocked APCs",1020,3
+incart,I22,1022,10,59,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 59 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 10 | paroxysmal VT, APCs, atrial couplets, blocked APCs",1020,3
+incart,I23,1023,11,52,M,earlier mi,"<age>: 52 <sex>: M <diagnoses> Earlier MI | patient 11 | polymorphic PVCs, intraventricular block",1023,2
+incart,I24,1024,11,52,M,earlier mi,"<age>: 52 <sex>: M <diagnoses> Earlier MI | patient 11 | PVCs,   ST depression",1023,2
+incart,I25,1025,12,66,F,sinus node dysfunction,<age>: 66 <sex>: F <diagnoses> Sinus node dysfunction | patient 12 | paroxysmal VT,1025,2
+incart,I26,1026,12,66,F,sinus node dysfunction,"<age>: 66 <sex>: F <diagnoses> Sinus node dysfunction | patient 12 | ventricular couplets, paroxysmal supraventricular tachycardia",1025,2
+incart,I27,1027,13,60,M,,"<age>: 60 <sex>: M | patient 13 | ventricular bigeminy, trigeminy, PVCs",1027,2
+incart,I28,1028,13,60,M,,<age>: 60 <sex>: M | patient 13 | PVCs on bradycardia,1027,2
+incart,I29,1029,14,41,F,,"<age>: 41 <sex>: F | patient 14 | PVCs, couplets, paroxysmal VT, noise",1029,4
+incart,I30,1030,14,41,F,,<age>: 41 <sex>: F | patient 14 | VT,1029,4
+incart,I31,1031,14,41,F,,"<age>: 41 <sex>: F | patient 14 | paroxysmal VT, baseline wander",1029,4
+incart,I32,1032,14,41,F,,<age>: 41 <sex>: F | patient 14 | ventricular bigeminy,1029,4
+incart,I33,1033,15,40,M,,"<age>: 40 <sex>: M | patient 15 | PVCs, SVEBs,  supraventricular couplets",1033,2
+incart,I34,1034,15,40,M,,"<age>: 40 <sex>: M | patient 15 | SVEBs, couplets,  paroxysmal supraventricular tachycardia with aberrated QRS",1033,2
+incart,I35,1035,16,38,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 38 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 16 | ventricular couplets, fusion beats on tachycardia",1035,3
+incart,I36,1036,16,38,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 38 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 16 | PVCs, ventricular couplets as bigeminy",1035,3
+incart,I37,1037,16,38,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 38 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 16 | PVCs on bradycardia",1035,3
+incart,I38,1038,17,60,F,"coronary artery disease, arterial hypertension","<age>: 60 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 17 | PVCs, couplets, triplets on tachycardia",1038,2
+incart,I39,1039,17,60,F,"coronary artery disease, arterial hypertension","<age>: 60 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 17 | PVCs and couplets on bradycardia",1038,2
+incart,I40,1040,18,66,M,transient ischemic attack,"<age>: 66 <sex>: M <diagnoses> Transient ischemic attack | patient 18 | PVCs, ventricular bigeminy, ST change",1040,2
+incart,I41,1041,18,66,M,transient ischemic attack,"<age>: 66 <sex>: M <diagnoses> Transient ischemic attack | patient 18 | PVCs, sinus arrhythmia, noise",1040,2
+incart,I42,1042,19,19,M,,"<age>: 19 <sex>: M | patient 19 | PVCs, ventricular couplets, ventricular bigeminy, paroxysmal VT",1042,2
+incart,I43,1043,19,19,M,,"<age>: 19 <sex>: M | patient 19 | PVCs, ventricular couplets, ventricular bigeminy, paroxysmal VT, ventricular rhythm",1042,2
+incart,I44,1044,20,53,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 53 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 20 | PVCs, paroxysmal VT",1044,3
+incart,I45,1045,20,53,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 53 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 20 | ventricular couplets",1044,3
+incart,I46,1046,20,53,F,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 53 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 20 | PVCs on tachycardia, fusion beats",1044,3
+incart,I47,1047,21,68,F,earlier mi,"<age>: 68 <sex>: F <diagnoses> Earlier MI | patient 21 | PVCs on sinus arrhythmia, ventricular bigeminy",1047,2
+incart,I48,1048,21,68,F,earlier mi,"<age>: 68 <sex>: F <diagnoses> Earlier MI | patient 21 | PVCs, ventricular couplets",1047,2
+incart,I49,1049,22,70,M,,"<age>: 70 <sex>: M | patient 22 | PVCs on bradycardia, atrial fibrillation",1049,2
+incart,I50,1050,22,70,M,,"<age>: 70 <sex>: M | patient 22 | PVCs, tachycardia, atrial fibrillation, ST depression",1049,2
+incart,I51,1051,23,56,M,,"<age>: 56 <sex>: M | patient 23 | PVCs on tachycardia, bigeminy, trigeminy",1051,3
+incart,I52,1052,23,56,M,,"<age>: 56 <sex>: M | patient 23 | PVCs on bradycardia, ventricular bigeminy",1051,3
+incart,I53,1053,23,56,M,,"<age>: 56 <sex>: M | patient 23 | PVCs, ventricular couplets and R-on-T",1051,3
+incart,I54,1054,24,74,M,earlier mi,"<age>: 74 <sex>: M <diagnoses> Earlier MI | patient 24 | PVCs, ventricular couplets, paroxysmal VT, noise",1054,3
+incart,I55,1055,24,74,M,earlier mi,<age>: 74 <sex>: M <diagnoses> Earlier MI | patient 24 | paroxysmal VT,1054,3
+incart,I56,1056,24,74,M,earlier mi,"<age>: 74 <sex>: M <diagnoses> Earlier MI | patient 24 | PVCs , positional form and HR change",1054,3
+incart,I57,1057,25,45,F,"coronary artery disease, arterial hypertension","<age>: 45 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 25 | fusion beats, ventricular couplets on tachycardia",1057,2
+incart,I58,1058,25,45,F,"coronary artery disease, arterial hypertension","<age>: 45 <sex>: F <diagnoses> Coronary artery disease, arterial hypertension | patient 25 | PVCs on bradycardia",1057,2
+incart,I59,1059,26,49,F,,"<age>: 49 <sex>: F | patient 26 | PVCs, ventricular couplets, ST elevation",1059,3
+incart,I60,1060,26,49,F,,<age>: 49 <sex>: F | patient 26 | ST elevation,1059,3
+incart,I61,1061,26,49,F,,"<age>: 49 <sex>: F | patient 26 | positional changes, bradycardia",1059,3
+incart,I62,1062,27,58,M,acute mi,"<age>: 58 <sex>: M <diagnoses> Acute MI | patient 27 | ventricular rhythm, ST elevation",1062,3
+incart,I63,1063,27,58,M,acute mi,<age>: 58 <sex>: M <diagnoses> Acute MI | patient 27 | PVCs,1062,3
+incart,I64,1064,27,58,M,acute mi,"<age>: 58 <sex>: M <diagnoses> Acute MI | patient 27 | PVCs, negative T",1062,3
+incart,I65,1065,28,58,F,,"<age>: 58 <sex>: F | patient 28 | PVCs, couplets, paroxysmal VT, fusion beats on tachycardia",1065,3
+incart,I66,1066,28,58,F,,"<age>: 58 <sex>: F | patient 28 | paroxysmal VT, noise",1065,3
+incart,I67,1067,28,58,F,,<age>: 58 <sex>: F | patient 28 | paroxysmal VT on tachycardia,1065,3
+incart,I68,1068,29,62,M,,"<age>: 62 <sex>: M | patient 29 | PVCs, WPW",1068,2
+incart,I69,1069,29,62,M,,"<age>: 62 <sex>: M | patient 29 | PVCs and ventricular couplets on bradycardia, WPW",1068,2
+incart,I70,1070,30,64,M,,"<age>: 64 <sex>: M | patient 30 | SVEBs with wide QRS, WPW",1070,2
+incart,I71,1071,30,64,M,,"<age>: 64 <sex>: M | patient 30 | paroxysmal atrial fibrillation, WPW, bundle-branch blocks",1070,2
+incart,I72,1072,31,73,M,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 73 <sex>: M <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 31 | PVCs and couplets on tachycardia",1072,2
+incart,I73,1073,31,73,M,"coronary artery disease, arterial hypertension, left ventricular hypertrophy","<age>: 73 <sex>: M <diagnoses> Coronary artery disease, arterial hypertension, left ventricular hypertrophy | patient 31 | PVCs on bradycardia, SVEBs, couplets",1072,2
+incart,I74,1074,32,66,M,earlier mi,<age>: 66 <sex>: M <diagnoses> Earlier MI | patient 32 | numerous fusion beats and PVCs on tachycardia,1074,2
+incart,I75,1075,32,66,M,earlier mi,<age>: 66 <sex>: M <diagnoses> Earlier MI | patient 32 | PVCs and paroxysmal VT on bradycardia,1074,2
+svdb,800,2800,,,,,,2800,1
+svdb,801,2801,,,,,,2801,1
+svdb,802,2802,,,,,,2802,1
+svdb,803,2803,,,,,,2803,1
+svdb,804,2804,,,,,,2804,1
+svdb,805,2805,,,,,,2805,1
+svdb,806,2806,,,,,,2806,1
+svdb,807,2807,,,,,,2807,1
+svdb,808,2808,,,,,,2808,1
+svdb,809,2809,,,,,,2809,1
+svdb,810,2810,,,,,,2810,1
+svdb,811,2811,,,,,,2811,1
+svdb,812,2812,,,,,,2812,1
+svdb,820,2820,,,,,,2820,1
+svdb,821,2821,,,,,,2821,1
+svdb,822,2822,,,,,,2822,1
+svdb,823,2823,,,,,,2823,1
+svdb,824,2824,,,,,,2824,1
+svdb,825,2825,,,,,,2825,1
+svdb,826,2826,,,,,,2826,1
+svdb,827,2827,,,,,,2827,1
+svdb,828,2828,,,,,,2828,1
+svdb,829,2829,,,,,,2829,1
+svdb,840,2840,,,,,,2840,1
+svdb,841,2841,,,,,,2841,1
+svdb,842,2842,,,,,,2842,1
+svdb,843,2843,,,,,,2843,1
+svdb,844,2844,,,,,,2844,1
+svdb,845,2845,,,,,,2845,1
+svdb,846,2846,,,,,,2846,1
+svdb,847,2847,,,,,,2847,1
+svdb,848,2848,,,,,,2848,1
+svdb,849,2849,,,,,,2849,1
+svdb,850,2850,,,,,,2850,1
+svdb,851,2851,,,,,,2851,1
+svdb,852,2852,,,,,,2852,1
+svdb,853,2853,,,,,,2853,1
+svdb,854,2854,,,,,,2854,1
+svdb,855,2855,,,,,,2855,1
+svdb,856,2856,,,,,,2856,1
+svdb,857,2857,,,,,,2857,1
+svdb,858,2858,,,,,,2858,1
+svdb,859,2859,,,,,,2859,1
+svdb,860,2860,,,,,,2860,1
+svdb,861,2861,,,,,,2861,1
+svdb,862,2862,,,,,,2862,1
+svdb,863,2863,,,,,,2863,1
+svdb,864,2864,,,,,,2864,1
+svdb,865,2865,,,,,,2865,1
+svdb,866,2866,,,,,,2866,1
+svdb,867,2867,,,,,,2867,1
+svdb,868,2868,,,,,,2868,1
+svdb,869,2869,,,,,,2869,1
+svdb,870,2870,,,,,,2870,1
+svdb,871,2871,,,,,,2871,1
+svdb,872,2872,,,,,,2872,1
+svdb,873,2873,,,,,,2873,1
+svdb,874,2874,,,,,,2874,1
+svdb,875,2875,,,,,,2875,1
+svdb,876,2876,,,,,,2876,1
+svdb,877,2877,,,,,,2877,1
+svdb,878,2878,,,,,,2878,1
+svdb,879,2879,,,,,,2879,1
+svdb,880,2880,,,,,,2880,1
+svdb,881,2881,,,,,,2881,1
+svdb,882,2882,,,,,,2882,1
+svdb,883,2883,,,,,,2883,1
+svdb,884,2884,,,,,,2884,1
+svdb,885,2885,,,,,,2885,1
+svdb,886,2886,,,,,,2886,1
+svdb,887,2887,,,,,,2887,1
+svdb,888,2888,,,,,,2888,1
+svdb,889,2889,,,,,,2889,1
+svdb,890,2890,,,,,,2890,1
+svdb,891,2891,,,,,,2891,1
+svdb,892,2892,,,,,,2892,1
+svdb,893,2893,,,,,,2893,1
+svdb,894,2894,,,,,,2894,1
