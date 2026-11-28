@@ -1,4 +1,4 @@
-# RIMC: Rhythm Irregularity, Morphology Consistency, and Patient-Level ECG Classifier Performance: Largely Explained by Ectopic Beat Composition
+# Rhythm Irregularity, Morphology Consistency, and Patient-Level ECG Classifier Performance: Largely Explained by Ectopic Beat Composition
 
 Code and derived data for the article
 
