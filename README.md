@@ -1,4 +1,4 @@
-# Rhythm Irregularity, Morphology Consistency, and Patient-Level ECG Classifier Performance: Largely Explained by Ectopic Beat Composition
+# Rhythm Irregularity and Morphology Consistency Associated with Patient-Level AI Arrhythmia Detection Performance: Largely Explained by Ectopic Beat Composition
 
 Code and derived data for the article
 
