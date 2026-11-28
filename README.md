@@ -23,13 +23,13 @@ The notebooks were run on Google Colab with a single NVIDIA A100 GPU, using Pyth
 All notebooks read and write under one Google Drive folder, set at the top of each notebook:
 
 ```python
-DRIVE_BASE = '/content/drive/MyDrive/patient-f1'
+DRIVE_BASE = '/content/drive/MyDrive/RIMC'
 ```
 
 Expected layout:
 
 ```
-patient-f1/
+RIMC/
 ├── data/            # raw PhysioNet archives: mit-bih.zip, incartdb.zip, svdb.zip
 ├── code/            # the notebooks of this repository (models.ipynb is imported by trainCV)
 ├── processed/       # preprocessed beat windows, labels, and the recording-to-patient map
